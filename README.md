@@ -8,8 +8,8 @@ spawned!
 
 And Auto Build has
 
-HUT
-BIG HOUSE
-BOX
-LAMP
-LADDER
+HUT,
+BIG HOUSE,
+BOX,
+LAMP,
+LADDER,
